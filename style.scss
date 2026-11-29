@@ -54,7 +54,8 @@ h5 {
 }
 p{
     --font-family: 'noto sans', sans-serif;
-    --font-sans-serif: 'noto sans';    font-size: 1.313rem;
+    --font-sans-serif: 'noto sans';    
+    font-size: 1.313rem;
     font-weight: 400;
     margin-bottom: 1.75rem;
 }
@@ -68,7 +69,7 @@ hr{
     box-shadow: rgba(0, 0, 0, 0.075) 0px 4px 4px 0px;
 }
 .hero{
-    background-image: url(images/Beach.jpg);
+    background-image: url(/images/Beach.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
