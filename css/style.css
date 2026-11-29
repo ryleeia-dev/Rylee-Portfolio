@@ -72,7 +72,7 @@ hr{
     box-shadow: rgba(0, 0, 0, 0.075) 0px 4px 4px 0px;
 }
 .hero{
-    background-image: url"../Images/Beach.jpg";
+    background-image: url('../Images/Beach.jpg');
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -87,11 +87,11 @@ hr{
     margin-top: 1.25rem;
 }
 .project-details{
-        font-family: 'noto sans';
-        font-size: 1.75rem;
-        text-decoration:none;
-        color: inherit;
-        padding-right: 0.75rem;
+    font-family: 'noto sans';
+    font-size: 1.75rem;
+    text-decoration:none;
+    color: inherit;
+    padding-right: 0.75rem;
 }
 .card{
     margin-left: 2.5rem;
