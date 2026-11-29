@@ -72,7 +72,7 @@ hr{
     box-shadow: rgba(0, 0, 0, 0.075) 0px 4px 4px 0px;
 }
 .hero{
-    background-image: url("../Images/Beach.jpg");
+    background-image: url("../../Images/Beach.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
