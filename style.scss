@@ -76,18 +76,20 @@ hr{
     box-shadow: rgba(0, 0, 0, 0.075) 0px 4px 4px 0px;
 }
 .link-group{
-    font-family: 'noto sans';
+    --font-family: 'noto sans', sans-serif;
+    --font-sans-serif: 'noto sans';    
     font-size: 1.25rem;
     font-weight: 600;
     text-align: center;
     margin-top: 1.25rem;
 }
 .project-details{
-        font-family: 'noto sans';
-        font-size: 1.75rem;
-        text-decoration:none;
-        color: inherit;
-        padding-right: 0.75rem;
+    --font-family: 'noto sans', sans-serif;
+    --font-sans-serif: 'noto sans';        
+    font-size: 1.75rem;
+    text-decoration:none;
+    color: inherit;
+    padding-right: 0.75rem;
 }
 .card{
     margin-left: 2.5rem;
@@ -106,8 +108,8 @@ img{
     width: 100%;
 }
 .btn-primary{
-    font-family: 'noto sans';
-    font-size: 1.5rem;
+    --font-family: 'noto sans', sans-serif;
+    --font-sans-serif: 'noto sans';    font-size: 1.5rem;
     background-color: #0032DB; 
     margin: 0 auto;
     margin-top: 1.75rem;
@@ -115,7 +117,8 @@ img{
     display: block;
 }
 .form-label{
-    font-family: 'noto sans';
+    --font-family: 'noto sans', sans-serif;
+    --font-sans-serif: 'noto sans';
     font-size: 1rem;
 }
 .mb-3{
