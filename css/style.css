@@ -98,9 +98,6 @@ hr{
     margin-bottom: 2.75rem;
     float: inherit;
 }
-.card-img-top{
-    height: fixed;
-}
 .card-text{
     text-align: center;
 }
