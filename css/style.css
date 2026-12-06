@@ -110,11 +110,10 @@ hr{
     text-align: center;
 }
 img{
-    display: block;
+    display: flex;
     align-items: center;
     margin: 0 auto;
     width: 50%;
-    align-content: center;
 }
 .btn-primary{
     font-family: 'noto sans';
