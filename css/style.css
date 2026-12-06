@@ -98,6 +98,7 @@ hr{
     margin-bottom: 2.75rem;
     float: inherit;
     display: flex;
+    justify-content: center;
     align-items: center;
 }
 .card-text{
