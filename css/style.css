@@ -107,8 +107,6 @@ hr{
 img{
     display: block;
     margin: 0 auto;
-    width: 25%;
-    height: 25%;
 }
 .btn-primary{
     font-family: 'noto sans';
