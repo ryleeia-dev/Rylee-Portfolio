@@ -111,6 +111,7 @@ hr{
 }
 img{
     display: block;
+    align-items: center;
     margin: 0 auto;
     width: 50%;
     align-content: center;
