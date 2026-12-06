@@ -93,6 +93,11 @@ hr{
     color: inherit;
     padding-right: 0.75rem;
 }
+.col{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
 .card{
     margin-left: 2.5rem;
     margin-bottom: 2.75rem;
