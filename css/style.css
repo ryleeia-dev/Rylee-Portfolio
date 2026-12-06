@@ -100,7 +100,6 @@ hr{
     display: flex;
     justify-content: center;
     align-items: center;
-    align-content: center;
 }
 .card-text{
     text-align: center;
