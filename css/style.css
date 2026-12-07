@@ -110,8 +110,8 @@ hr{
     text-align: center;
 }
 img{
-    display: flex;
-    align-items: center;
+    display: block;
+    align-content: center;
     margin: 0 auto;
     width: 50%;
 }
